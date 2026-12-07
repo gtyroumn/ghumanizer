@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/python-3.11%2B-5D45A3" alt="Python">
   <img src="https://img.shields.io/badge/UI-PySide6%20(Qt%206)-5D45A3" alt="UI">
   <img src="https://img.shields.io/badge/languages-UK%20%7C%20RU%20%7C%20EN-5D45A3" alt="Languages">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-5D45A3" alt="License: GPL-3.0"></a>
 </p>
 
 <p align="center">
@@ -187,3 +188,8 @@ tools/                    scripts that rebuild the thesauri from source dictiona
 | English thesaurus | LibreOffice dictionaries, generated from WordNet 3.0 | WordNet License |
 
 Full notices are in [`data/licenses`](data/licenses).
+
+## License
+
+GHumanizer is free software, distributed under the [GNU General Public License v3.0](LICENSE).
+You may use, study, modify and redistribute it; modified versions must be distributed under the same license.
