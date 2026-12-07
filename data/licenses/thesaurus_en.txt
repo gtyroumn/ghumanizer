@@ -1,0 +1,8 @@
+English thesaurus (th_en_US_v2) from the LibreOffice dictionaries project,
+generated from WordNet 3.x (Princeton University).
+
+WordNet License: Permission to use, copy, modify and distribute this software and
+database and its documentation for any purpose and without fee or royalty is hereby
+granted, provided that the copyright notice and these statements appear on all copies.
+WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved.
+Source: https://github.com/LibreOffice/dictionaries/tree/master/en
