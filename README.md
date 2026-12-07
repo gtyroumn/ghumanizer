@@ -18,6 +18,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/gtyroumn/ghumanizer/releases/latest/download/GHumanizer-Setup.exe"><img src="https://img.shields.io/badge/Download-GHumanizer--Setup.exe-7653D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download GHumanizer-Setup.exe"></a>
+</p>
+
+<p align="center">
   <img src="screenshots/app.png" width="860" alt="Main window">
 </p>
 
@@ -101,7 +105,7 @@ The **Own model or API** button below the model list opens the connection dialog
 
 ## Installation
 
-Download `GHumanizer-Setup.exe` from [Releases](../../releases) and run it. Administrator rights are not required.
+Download [`GHumanizer-Setup.exe`](https://github.com/gtyroumn/ghumanizer/releases/latest/download/GHumanizer-Setup.exe) from the [latest release](https://github.com/gtyroumn/ghumanizer/releases/latest) and run it. Windows SmartScreen may show a warning because the installer is not code-signed: choose *More info → Run anyway*. Administrator rights are not required.
 
 <p align="center">
   <img src="screenshots/setup_1_welcome.png" width="420" alt="Installer: welcome">
